@@ -2301,6 +2301,11 @@
 	],
 	"video": [
 		{
+			"title": "German subtitle file checker",
+			"description": "Check a subtitle file for overlapping captions, long lines, reading speed, and timing format in your browser. The tool and examples are in German.",
+			"url": "https://untertitel-pruefung.pluckygrape64.chatgpt.site/#check"
+		},
+		{
 			"title": "Video accessibility guide for content creators and viewers",
 			"description": "Accessible videos not only help those with disabilities but benefits others who want to engage with your videos. Here's what you need to know to make your videos accessible.",
 			"additional": "Adobe",
